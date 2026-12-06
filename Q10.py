@@ -1,7 +1,9 @@
- # Write a program to calculate area of an equilateral triangle.
-import math
+n = int(input("Enter a three-digit number: "))
 
-side = float(input("Enter the side of the equileateral triangle: "))
-area = (math.sqrt(3) / 4) * side **2
+a = n // 100
+b = (n // 10) % 10
+c = n % 10
 
-print("Area of equilateral tringale =", area)
+reverse = c * 100 + b * 10 + a
+
+print("Reverse number =", reverse)

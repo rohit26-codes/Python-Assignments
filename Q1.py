@@ -1,13 +1,8 @@
-# Write a program to calculate the percentage of student based on marks of any 5 subjects
+# Convert the time entered in hh,min and sec into seconds.
 
-m1 = float(input("Enter marks of subject 1:"))
-m2 = float(input("Enter marks of subject 2:"))
-m3 = float(input("Enter marks of subject 3:"))
-m4 = float(input("Enter marks of subject 4:"))
-m5 = float(input("Enter marks of subject 5:"))
+hours = int(input("Enter hours: "))
+minutes = int(input("Enter minutes: "))
+seconds = int(input("Enter seconds: "))
+total_seconds = hours * 3600 + minutes * 60 + seconds
 
-total = m1 + m2 + m3 + m4 + m5
-percentage =(total / 500) * 100
-
-print("Total Marks =", total)
-print("percentage =", percentage)
+print("Time in seconds =", total_seconds)

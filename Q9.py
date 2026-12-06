@@ -1,7 +1,10 @@
- # Write a program to enter base and height of a triangle and find its area.
-base = float(input("Enter base: "))
-height = float(input("Enter height: "))
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
-area = 0.5 * base * height
+a = a + b
+b = a - b
+a = a - b
 
-print("Area of triangle =", area)
+print("After swapping:")
+print("First number =", a)
+print("Second number =", b)

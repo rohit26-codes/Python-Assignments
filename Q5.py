@@ -1,8 +1,8 @@
- # Write a program to enter P, T, R and calculate Compound Interest.
-P = float(input("Enter Principle:"))
-T = float(input("Enter Time:"))
-R = float(input("Enter Rate:"))
+cost_price = float(input("Enter cost price: "))
+discount = float(input("Enter discount (%) "))
 
-CI = P * (1 + R / 100) ** T - P
+discount_amount = cost_price * discount / 100
+selling_price = cost_price - discount_amount
 
-print("Compound Interset =", CI)
+print("Discount amount =", discount_amount)
+print("Selling price =", selling_price)

@@ -1,8 +1,11 @@
-# Write a program to enter P, T, R and calculate simple Interest.
-P = float(input("Enter Principal:"))
-T = float(input("Enter Time:"))
-R = float(input("Enter Rate:"))
+base = float(input("Enter base of triangle: "))
+height = float(input("Enter height of triangle: "))
 
-SI = (P * T * R) / 100
+triangle_area = 0.5 * base * height
+length = float(input("Enter length of rectangle: "))
+breadth = float(input("Enter breadth of rectangle: "))
 
-print("Simple interset =", SI)
+rectangle_area = length * breadth
+
+print("Area of Triangle +", triangle_area)
+print("Area of  Rectangle =", rectangle_area)

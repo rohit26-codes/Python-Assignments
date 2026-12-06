@@ -1,13 +1,10 @@
-# Write a program to convert days into years, weeks and days.
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
-days = int(input("Enter number of days: "))
+temp = a
+a = b
+b = temp
 
-years = days // 365
-remaining_days = days % 365
-
-weeks = remaining_days // 7
-remaining_days = remaining_days % 7
-
-print("Years:", years)
-print("Weeks:", weeks)
-print("Days:", remaining_days)
+print("After swappping:")
+print("First number =", a)
+print("Second number =", b)

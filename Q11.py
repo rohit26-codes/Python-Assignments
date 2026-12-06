@@ -1,10 +1,10 @@
-# Find the area and circumference of circle.
+amount = int(input("Enter amount:"))
 
-import math
+notes = [500, 200, 100, 50, 20, 10, 5, 1]
+count = 0
 
-radius = float(input("Enter radius: "))
-area = math.pi * radius ** 2
-circumference = 2 * math.pi * radius
+for note in notes:
+    count += amount // note
+    amount = amount % note 
 
-print("Area of circle =", area)
-print("Circumference of circule =", circumference)
+    print("Minimum number of notes =", count)

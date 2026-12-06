@@ -1,10 +1,10 @@
- # Program to find quotient and remainder of two numbers.
+feet = int(input("Enter feet: "))
+inches = float(input("Enter inches: "))
 
-a = int(input("Enter first number:"))
-b = int(input("Enter second number:"))
+total_inches = feet * 12 + inches
+total_cm = total_inches * 2.54
 
-quotiet = a // b
-remainder = a % b
+meters = int(total_cm // 100)
+centimeters = total_cm % 100
 
-print("Quotient =", quotiet)
-print("Remainder =", remainder)
+print("Distance =", meters, "meters and", centimeters,"centimeters")

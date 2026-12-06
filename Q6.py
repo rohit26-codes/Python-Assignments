@@ -1,7 +1,9 @@
-#  Write a Program to input two angles from user and find third angle of the triangle.
-angle1 = float(input("Enter first angle:"))
-angle2 = float(input("Enter second angle:"))
+basic = float(input("Enter basic salary: "))
 
-angle3 = 180 - (angle1 + angle2)
+da = 10 / 100 * basic
+ta = 12 / 100 * basic
+hra = 15 / 100 * basic
 
-print("Third angle =", angle3,"Degrees")
+total = basic + da + ta + hra
+
+print("Total Salary =", total)
