@@ -1,3 +1,5 @@
+# Find the area and circumference of circle.
+
 import math
 
 radius = float(input("Enter radius: "))
