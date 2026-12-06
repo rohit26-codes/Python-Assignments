@@ -1,3 +1,4 @@
+#  Write a Program to input two angles from user and find third angle of the triangle.
 angle1 = float(input("Enter first angle:"))
 angle2 = float(input("Enter second angle:"))
 
