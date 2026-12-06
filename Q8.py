@@ -1,3 +1,5 @@
+# Write a program to convert days into years, weeks and days.
+
 days = int(input("Enter number of days: "))
 
 years = days // 365
