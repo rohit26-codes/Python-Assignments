@@ -1,4 +1,8 @@
-c = float(input("Enter temperature in Celsius: "))
-f = (c * 9 / 5) + 32
+#  Write a program to input any alphabet and check whether it is vowel or consonant.
 
-print("Temperatre in Fahrenheit =",f)
+letter = input("Enter an alphabet: ")
+
+if letter.lower() in "aeiou":
+    print("Vowel")
+else:
+    print("Consonant")

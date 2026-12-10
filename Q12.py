@@ -1,7 +1,14 @@
-# Find the volume of sphere.
-import math
+#  Write a program to check if given 3 digit number is a palindrome or not.
 
-radius = float(input("Enter radius of sphere: "))
-volume = (4 / 3) * math.pi * radius ** 3
+num = int(input("Enter a 3 digit number: "))
 
-print("Volume of sphere =", volume)
+a = num // 100
+b = (num // 10) % 10
+c = num % 10
+
+rev = c * 100 + b * 10 + a
+
+if num == rev:
+    print("Palindrome Number")
+else:
+    print("Not a Palindrome Number")

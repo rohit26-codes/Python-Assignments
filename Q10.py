@@ -1,9 +1,11 @@
-n = int(input("Enter a three-digit number: "))
+#  Write a program to check if person is eligible to marry or not (male age >=21 and female age>=18)
 
-a = n // 100
-b = (n // 10) % 10
-c = n % 10
+gender = input("Enter gender (male/female): ")
+age = int(input("Enter age: "))
 
-reverse = c * 100 + b * 10 + a
-
-print("Reverse number =", reverse)
+if gender == "male" and age >= 21:
+    print("Eligible to marry")
+elif gender == "female" and age >= 18:
+    print("Eligible to marry")
+else:
+    print("Not eligible to marry")

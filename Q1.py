@@ -1,8 +1,12 @@
-# Convert the time entered in hh,min and sec into seconds.
+#  Write a program to check if the given number is positive or negative.
 
-hours = int(input("Enter hours: "))
-minutes = int(input("Enter minutes: "))
-seconds = int(input("Enter seconds: "))
-total_seconds = hours * 3600 + minutes * 60 + seconds
+num = int(input("Enter a number: "))
 
-print("Time in seconds =", total_seconds)
+if num > 0:
+    print("Positive number")
+
+elif num < 0:
+    print("Negative number")
+
+else:
+    print("Zero")

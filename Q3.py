@@ -1,10 +1,10 @@
-feet = int(input("Enter feet: "))
-inches = float(input("Enter inches: "))
+#  Write a program to input angles of a triangle and check whether triangle is valid or not.
 
-total_inches = feet * 12 + inches
-total_cm = total_inches * 2.54
+a = int(input("Enter first angle: "))
+b = int(input("Enter second angle: "))
+c = int(input("Enter third angle: "))
 
-meters = int(total_cm // 100)
-centimeters = total_cm % 100
-
-print("Distance =", meters, "meters and", centimeters,"centimeters")
+if a > 0 and b > 0 and c > 0 and a + b + c == 180:
+    print("Triangle is valid")
+else:
+    print("Triangle is invalid")

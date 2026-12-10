@@ -1,8 +1,10 @@
-cost_price = float(input("Enter cost price: "))
-discount = float(input("Enter discount (%) "))
-
-discount_amount = cost_price * discount / 100
-selling_price = cost_price - discount_amount
-
-print("Discount amount =", discount_amount)
-print("Selling price =", selling_price)
+#  Write a program to calculate profit or loss.
+a = int(input("Enter first side: "))
+b = int(input("Enter second side: "))
+c = int(input("Enter third side: "))
+if a == b == c:
+    print("Equilateral triangle")
+elif a == b or b == c or a == c:
+    print("Isosceles triangle")
+else:
+    print("Scalene triangle")

@@ -1,11 +1,10 @@
-base = float(input("Enter base of triangle: "))
-height = float(input("Enter height of triangle: "))
+#  Write a program to input all sides of a triangle and check whether triangle is valid or not.
 
-triangle_area = 0.5 * base * height
-length = float(input("Enter length of rectangle: "))
-breadth = float(input("Enter breadth of rectangle: "))
+a = int(input("Enter first side: "))
+b = int(input("Enter second side: "))
+c = int(input("Enter third side: "))
 
-rectangle_area = length * breadth
-
-print("Area of Triangle +", triangle_area)
-print("Area of  Rectangle =", rectangle_area)
+if a + b > c and b + c > b and b + c > a:
+    print("Triangle is valid")
+else:
+    print("Trangle is invalid")

@@ -1,9 +1,12 @@
-basic = float(input("Enter basic salary: "))
+#  Write a program to calculate profit or loss.
+cp = float(input("Enter cost price: "))
+sp = float(input("Enter selling price: "))
 
-da = 10 / 100 * basic
-ta = 12 / 100 * basic
-hra = 15 / 100 * basic
-
-total = basic + da + ta + hra
-
-print("Total Salary =", total)
+if sp > cp:
+    profit = sp - cp
+    print("Profit =", profit)
+elif cp > sp:
+    loss = cp - sp
+    print("Loss =", loss)
+else:
+    print("No Profit No Loss")
