@@ -1,10 +1,25 @@
-amount = int(input("Enter amount:"))
+#  Accept age of five people and also per person ticket amount and then calculate total 
+# amount to ticket to travel for all of them based on following condition : 
+# a. Children below 12 = 30% discount
+# b. Senior citizen (above 59) = 50% discount 
+# c. Others need to pay full.
 
-notes = [500, 200, 100, 50, 20, 10, 5, 1]
-count = 0
+ticket = float(input("Enter ticket amount per persone: "))
 
-for note in notes:
-    count += amount // note
-    amount = amount % note 
+total = 0
 
-    print("Minimum number of notes =", count)
+for i in range(1, 6):
+   age = int(input("Enter age of persone: "))
+
+   if age < 12:
+      amount = ticket - (ticket * 30 / 100)
+
+   elif age > 59:
+      amount = ticket - (ticket * 50 / 100)
+
+   else:
+       amount = ticket
+
+   total = total + amount
+        
+print("Total ticket amount =", total)

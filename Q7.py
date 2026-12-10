@@ -1,9 +1,9 @@
-n = int(input("Enter a three-digit number: "))
+# Write a program to check if user has entered correct userid and password.
 
-a = n // 100
-b = (n // 10) % 10
-c = n % 10
+userid = input("Enter user ID: ")
+password = input("Enter password: ")
 
-sum = a + b + c
-
-print("Sum of digits =", sum)
+if userid == "Rohit" and password == "8573":
+    print("Login successful")
+else:
+    print("Invalid user ID or password")
